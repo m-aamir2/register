@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="shortcut icon" type="image/x-icon" href="landing_pages/images/favicon.png" sizes="32x32" />
+    <link rel="icon" type="image/x-icon" href="/landing_pages/images/favicon.ico" />
+<link rel="shortcut icon" type="image/x-icon" href="/landing_pages/images/favicon.ico" />
+    <title> Bright </title>
+    <link rel="stylesheet" type="text/css" href="landing_pages/css/style.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"
+        integrity="sha512-0QbL0ph8Tc8g5bLhfVzSqxe9GERORsKhIn1IrpxDAgUsbBGz/V7iSav2zzW325XGd1OMLdL4UiqRJj702IeqnQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</head>
+
+<body class="page theme-violet inner-page" data-theme="theme-violet">
+
+    <div class="wrapper">
+
+        <header class="page_header">
+            <div class="container d-flex">
+                <div class="col-logo">
+                    <a href=<%=@bright_url%>><img src="landing_pages/images/logo.svg" alt="Bright"></a>
+                </div>
+                <div class="col-nav d-lg-flex">
+                    <nav class="page_nav">
+                        <ul class="page_nav_list">
+                            <li class="nav_item menu-item-has-children">
+                                <a class="nav_link" href="#">Products</a>
+                                <ul class="sub-menu">
+                                    <li><a href="<%=@recoveryrecord_url%>">Eating Disorders</a></li>
+                                    <li><a href="<%=@moodlinks_url%>">Mood & Anxiety Disorders</a></li>
+                                    <li><a href="<%=@recoverypath_url%>">Substance Use Disorders</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_item"><a class="nav_link" href="/providers">For Providers</a></li>
+                            <li class="nav_item"><a class="nav_link" href="/researchers">For Researchers</a></li>
+                            <li class="nav_item"><a class="nav_link" href="/health_plans">For Health Plans</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header_cta">
+                        <a href="/contact" class="btn btn-outline">Contact Us</a>
+                    </div>
+                </div>
+                <div class="col-menu d-lg-none">
+                    <div class="humburger">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="page_main">
+
+            <section class="section contact_sec">
+                <div class="container">
+                    <div class="title_wrap text-center">
+                        <h1 class="section_title">Clinician Account Registration </p>
+                    </div>
+
+                    <div class="row -mx-12 -md-my-8 justify-content-center">
+                        <div class="col-sm-12 col-md-8 column">
+                            <div class="contact_form_wrapper">
+                                <form class="contact_form">
+                                    <div class="row -mx-12 -my-12">
+                                        <div class="col-md-6">
+                                            <label class="form-label">Email address<span
+                                                    style="color: black;">*</span></label>
+                                            <div class="form-group">
+                                                <input type="text" class="form-control">
+                                            </div>
+                                            <p class="small-text">Please use your work email</p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label">Password<span
+                                                    style="color: black;">*</span></label>
+                                            <div class="form-group position-relative">
+                                                <input type="password" class="form-control" id="passwordInput">
+                                                <img src="landing_pages/icons/eye-icon.svg"
+                                                    alt="Toggle Password Visibility" class="password-toggle-icon"
+                                                    onclick="togglePasswordVisibility()"
+                                                    style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer; width: 20px;">
+                                            </div>
+                                            <p class="small-text">Needs to contain at least 8 char.</p>
+
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">First Name<span
+                                                    style="color: black;">*</span></label>
+                                            <div class="form-group">
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">Last Name<span
+                                                    style="color: black;">*</span></label>
+                                            <div class="form-group">
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">Clinic/Organisation</label>
+                                            <div class="form-group">
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">Your preferred terminology</label>
+                                            <div class="form-group" style="display: flex; gap: 48px;">
+                                                <div class="sub-box-check">
+                                                    <input type="checkbox" id="patient">
+                                                    <label for="patient">Patient</label>
+                                                </div>
+                                                <div class="sub-box-check">
+                                                    <input type="checkbox" id="client">
+                                                    <label for="client">Client</label>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">Your profession</label>
+
+                                            <select name="sample" id="">
+                                                <option value="Select several or all">Select your profession</option>
+                                                <option>Select several-1</option>
+                                                <option>Select several-2</option>
+                                                <option>Select several-3</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label">Clinic/Organisation’s patient mix</label>
+
+                                            <select name="sample" id="">
+                                                <option value="Select several or all">Select one or several</option>
+                                                <option>Select several-1</option>
+                                                <option>Select several-2</option>
+                                                <option>Select several-3</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12  text-start">
+                                            <div class=" d-flex ">
+                                                <input type="checkbox" name="termsAgreement" id="termsAgreement"
+                                                    required>
+                                                <label for="termsAgreement" class="ms-2" style="margin-bottom: 0;">
+                                                    I agree to the <a href="/terms-of-use" target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        style="color: #4100F4; text-decoration: underline;">Terms of
+                                                        Use</a>
+                                                </label>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-12 col-btn text-center">
+                                            <input type="submit" value="Submit"
+                                                class="btn btn-field match-theme theme-violet">
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="page_footer">
+            <div class="container">
+                <div class="main_footer">
+                    <div class="row main-row -md-my-16">
+                        <div class="logo-column">
+                            <div class="footer_logo">
+                                <a href=<%=@bright_url%>><img src="landing_pages/images/logo.svg" alt=""></a>
+                            </div>
+                            <p>Bright is a multi-diagnostic platform dedicated to providing the next generation of
+                                behavioral health care.</p>
+                        </div>
+                        <div class="links-column">
+                            <h6>Main Links</h6>
+                            <ul>
+                                <li><a href="/providers">Provider Groups</a></li>
+                                <li><a href="/health_plans">Health Plans</a></li>
+                                <li><a href="/research">Research</a></li>
+                                <li><a href="/contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="links-column">
+                            <h6>Products</h6>
+                            <ul>
+                                <li><a href="#">Recovery Record</a></li>
+                                <li><a href="#">Recovery Path</a></li>
+                                <li><a href="#">Nourishly</a></li>
+                                <li><a href="#">Nourishly for Diabetes</a></li>
+                                <li><a href="#">MoodLinks</a></li>
+                                <li><a href="#">Fast FODMAP for IBS</a></li>
+                            </ul>
+                        </div>
+                        <div class="links-column">
+                            <h6>Help</h6>
+                            <ul>
+                                <li><a href="#">FAQ</a></li>
+                                <li><a href="#">Terms of Use</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div class="cont-column">
+                            <h6>Get In Touch</h6>
+                            <ul class="cont_links">
+                                <li class="d-none d-md-block"><a href="mailto:support@brighttherapeutics.com"><i
+                                            class="icon-mail"></i>support@brighttherapeutics.com</a></li>
+                                <li class="d-md-none"><a href="mailto:support@brighttherapeutics.com"><i
+                                            class="icon-mail"></i>support@bright.com</a></li>
+                                <li><a href="https://www.google.com/maps/place/San+Francisco,+CA,+USA/@37.757807,-122.5200019,12z/data=!4m6!3m5!1s0x80859a6d00690021:0x4a501367f076adff!8m2!3d37.7749295!4d-122.4194155!16zL20vMGQ2bHA?entry=ttu"
+                                        target="_blank"><i class="icon-map-pin"></i>San Francisco, USA</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright text-center">
+                    <p>Copyright 2023 &copy; Bright Theraputics, Inc. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <script>
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('passwordInput');
+            const icon = document.querySelector('.password-toggle-icon');
+
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                icon.src = 'landing_pages/icons/eye-off.svg    '; // You'll need an eye-off icon
+                icon.alt = 'Hide Password';
+            } else {
+                passwordInput.type = 'password';
+                icon.src = 'landing_pages/icons/eye-icon.svg';
+                icon.alt = 'Show Password';
+            }
+        }
+    </script>
+
+    <script src="landing_pages/js/jquery.matchHeight.js"></script>
+    <script src="landing_pages/js/custom.js"></script>
+</body>
+
+</html>
